@@ -5,7 +5,7 @@ const Footer = () => {
         {/* Copyright and legal */}
         <div className="text-center mb-8">
           <p className="text-lg font-semibold text-foreground mb-4">
-            © Instituto Despertamente - Copyright 2025 Todos os direitos reservados
+            © Instituto Despertamente - Copyright 2026 Todos os direitos reservados
           </p>
           
           <div className="max-w-4xl mx-auto text-sm text-muted-foreground leading-relaxed space-y-4">
